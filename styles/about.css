@@ -1,0 +1,28 @@
+.about-container {
+    margin-left: 5%;
+    margin-right: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #585473;
+    display: grid;
+    grid-template-columns: 50% 50%;
+
+}
+
+.about-container  h1 {
+    font-family: 'Courier New', Courier, monospace;
+    margin-top: 0;
+}
+
+.about-container img {
+    width: 400px;
+    margin-left: auto;
+}
+
+.about-description {
+    position: relative;
+}
+
+.about-list {
+list-style-type: "- ";
+}
+
