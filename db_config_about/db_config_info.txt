@@ -1,0 +1,18 @@
+tvc=# \d+ posts
+                                                              Table "public.posts"
+      Column      |            Type             | Collation | Nullable |      Default      | Storage  | Compression | Stats target | Description
+------------------+-----------------------------+-----------+----------+-------------------+----------+-------------+--------------+-------------
+ postid           | integer                     |           | not null |                   | plain    |             |              |
+ title            | character varying(255)      |           |          |                   | extended |             |              |
+ author           | character varying(255)      |           |          |                   | extended |             |              |
+ content          | text                        |           |          |                   | extended |             |              |
+ publication_date | timestamp without time zone |           |          | CURRENT_TIMESTAMP | plain    |             |              |
+Indexes:
+    "posts_pkey" PRIMARY KEY, btree (postid)
+Not-null constraints:
+    "posts_postid_not_null" NOT NULL "postid"
+Access method: heap
+
+
+
+------------------
