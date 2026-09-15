@@ -1,0 +1,219 @@
+
+
+/************************************************************************************************************************
+DESKTOP - DESKTOP - DESKTOP - DESKTOP - DESKTOP - DESKTOP - DESKTOP - DESKTOP - DESKTOP - DESKTOP - DESKTOP - DESKTOP - D
+************************************************************************************************************************/
+
+
+@media screen and (min-width: 768px) { 
+
+html {
+  font-size: 100%; /* Ensures the base is the user's browser default, usually 16px */
+}
+
+
+/* TOP NAV - TOP NAV TOP NAV - TOP NAV TOP NAV - TOP NAV TOP NAV - TOP NAV TOP NAV - TOP NAV TOP NAV - TOP NAV TOP NAV -
+ TOP NAV TOP NAV - TOP NAV TOP NAV - TOP NAV TOP NAV - TOP NAV TOP NAV - TOP NAV TOP NAV - TOP NAV TOP NAV - TOP NAV */
+
+
+.topnav ul {
+    list-style-type: none;
+    overflow: hidden;
+}
+
+#topnav-name {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+/* Style the links inside the navigation bar */
+.topnav a {
+  float: left;
+  padding: 15px 15px;
+  text-decoration: none;
+  font-size: 15px;
+  color: #585473;
+  overflow: hidden;
+}
+
+.topnav li {
+    float: left;
+}
+
+/* Change the color of links on hover */
+.topnav-right {
+    font-family: Arial, Helvetica, sans-serif;
+    float: right;
+    margin-top: 20px;
+    margin-right: 40px;
+    margin-bottom: 5%;
+}
+
+/* Style Button and horizontally align Button with links  */
+button {
+    margin-top: -10px;
+    padding: 10px;
+    color: #d8daf4;
+    background-color: #9d95cc;
+    border-radius: 4px;
+    border: 0px solid;
+}
+
+/* Change the color of links on hover */
+.topnav a:hover {
+    color:#8187DC;
+}
+
+.main-content {
+  display: flex;
+  justify-content: space-around;
+  
+}
+
+.main-left {
+  display:flex;
+  flex: 0 0 20%;
+  justify-content: center;
+  text-align: center;
+  border-style: bold;
+  color: #585473;
+  
+  
+}
+
+.main-left ul {
+  list-style: none;
+  justify-content: center;
+  text-align: center;
+  font-family: 'Courier New', monospace;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.main-left a{
+  color: inherit;
+  text-decoration: none;
+}
+
+.main-left a:hover {
+    color:#8187DC;
+}
+
+
+
+.c {
+  margin-bottom: 5%;
+}
+
+
+
+.main-right {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.article-post {
+  display: flex;
+  flex: 0 0 80%;
+  font-family: 'Times New Roman', serif;
+  color: #585473;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 5%;
+}
+
+.article-1 {
+  max-width: 700px;
+  text-align: center;
+}
+
+.article-post header {
+  font-family: 'Courier New', monospace;
+}
+
+
+.article-image {
+  max-width: 650px;
+  height: auto;
+}
+
+.article-text-body p {
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+
+.article-text-body ul {
+  width: 20rem;
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+  list-style-position:inside;
+  align-items: flex-start;
+}
+
+.article-text-body li {
+  padding-bottom: .5rem;
+}
+
+
+.section-divider {
+  border: none; /* Removes the default border */
+  height: 1.75px; /* Sets the thickness of the line */
+  background-color: #42080800; /* Sets the color of the line */
+  margin: 50px 0; /* Adds space above and below the line */
+}
+
+
+@media only screen and (max-width: 700px) {
+  .responsive {
+    width: 49.99999%;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  .responsive {
+    width: 100%;
+  }
+}
+
+.footer-container {
+  position: relative;
+  padding-top: 2.5rem;
+  width: 90%;
+  margin-right: auto;
+  margin-left: auto;
+  margin-top: 5%;
+  margin-bottom: 5%;
+}
+
+.footer-align-right {
+  text-align: right;
+  font-family: 'Courier New', Courier, monospace;
+  color: #9d95cc;
+}
+
+.footer-container img {
+  width: 20px;
+  bottom: 0;
+}
+
+.footer-logo-icons {
+  position: absolute;
+  margin-left: 2%;
+  margin-top: 30px;
+}
+
+.footer-logo-icons img {
+  padding: 5px;
+}
+
+
+
+}
+
+/************************************************************************************************************************
+DESKTOP - DESKTOP - DESKTOP - DESKTOP - DESKTOP - DESKTOP - DESKTOP - DESKTOP - DESKTOP - DESKTOP - DESKTOP - DESKTOP - D
+************************************************************************************************************************/
