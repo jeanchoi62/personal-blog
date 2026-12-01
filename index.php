@@ -9,13 +9,15 @@ function fmt_date(?string $d): string {
 
 try {
 
-      $pdo = new PDO(
-        'pgsql:host=localhost;port=5432;dbname=tvc',
-        'DB_USER',
-        'DB_PASSWORD',
-        [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
-        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]
-    );
+    $pdo = new PDO(
+    'pgsql:host=localhost;port=5432;dbname=tvc',
+    getenv('DB_USER'),
+    getenv('DB_PASSWORD'),
+    [
+        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC
+    ]
+);
 
     $slug = $_GET['post'] ?? '';
     $post = null;
